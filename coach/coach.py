@@ -106,8 +106,9 @@ def level2(data):
         ("A milestone with a due date that holds at least one issue",
          any(m.get("dueOn") and m["issues"]["totalCount"] > 0 for m in data["milestones"])),
         ("At least two different labels used on your issues", len(used) >= 2),
-        ("An issue added to a project board",
-         any(e.get("__typename") == "AddedToProjectV2Event" for i in issues for e in i["timelineItems"]["nodes"])),
+        ("An issue added to a public project board",
+         any(i["number"] in data.get("board_issues", set()) or
+             any(e.get("__typename") == "AddedToProjectV2Event" for e in i["timelineItems"]["nodes"]) for i in issues)),
     ]
 
 
@@ -280,6 +281,30 @@ def outside_world(owner):
     return count, level
 
 
+def board_issues(repo, numbers=60):
+    """Numbers of this repository's issues found on the owner's public boards.
+
+    The workflow's token cannot list an owner's boards, but it can read a public board by its
+    number, so the coach asks for boards 1 to 60 in one query and ignores the ones it cannot see.
+    """
+    owner = repo.split("/")[0]
+    item = "items(first: 100) { nodes { content { ... on Issue { number repository { nameWithOwner } } } } }"
+    fields = " ".join(f"p{k}: projectV2(number: {k}) {{ {item} }}" for k in range(1, numbers + 1))
+    query = f"query($o: String!) {{ repositoryOwner(login: $o) {{ ... on ProjectV2Owner {{ {fields} }} }} }}"
+    r = subprocess.run(["gh", "api", "graphql", "-f", f"query={query}", "-f", f"o={owner}"], capture_output=True, text=True)
+    try:
+        boards = (json.loads(r.stdout).get("data") or {}).get("repositoryOwner") or {}
+    except ValueError:
+        return set()
+    found = set()
+    for board in boards.values():
+        for node in ((board or {}).get("items") or {}).get("nodes") or []:
+            content = node.get("content") or {}
+            if (content.get("repository") or {}).get("nameWithOwner") == repo:
+                found.add(content["number"])
+    return found
+
+
 def ensure_labels(repo):
     for name, color, text in ((LESSON, "0e8a16", "A level of the course, opened by the coach"),
                               (PROGRESS, "5319e7", "The coach's record of finished levels")):
@@ -332,6 +357,8 @@ def main():
         level = next_level(done)
         if level is None:
             break
+        if level == 2:
+            data["board_issues"] = board_issues(repo)
         if level == 6:
             data["outside_contributions"], data["forks_level"] = outside_world(repo.split("/")[0])
         moves = CHECKS[level](data)

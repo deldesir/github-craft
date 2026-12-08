@@ -77,6 +77,10 @@ class Level2(unittest.TestCase):
                  milestones=[{"title": "Ready for exams", "dueOn": at(500), "issues": {"totalCount": 1}}])
         self.assertEqual(ticks(coach.level2(d)), [True, True, True])
 
+    def test_an_issue_found_on_a_public_board_counts(self):
+        self.assertTrue(coach.level2({**data([issue(3)]), "board_issues": {3}})[2][1])
+        self.assertFalse(coach.level2({**data([issue(3)]), "board_issues": {7}})[2][1])
+
     def test_an_empty_milestone_or_one_without_a_date_does_not_count(self):
         d = data([issue()], milestones=[{"dueOn": None, "issues": {"totalCount": 3}}, {"dueOn": at(9), "issues": {"totalCount": 0}}])
         self.assertEqual(ticks(coach.level2(d)), [False, False, False])
