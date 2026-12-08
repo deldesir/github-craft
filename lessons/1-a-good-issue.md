@@ -22,6 +22,10 @@ The coach looks for one issue, other than the lesson issues it opens itself, tha
 
 Open the issues of a project you use and admire, and read ten titles without opening any of them. Count how many tell you the outcome. Then open one that you could pick up tomorrow and notice what made that possible. You will usually find the same three things: a title that says what, a line that says when it is done, and a name.
 
+## Going further
+
+GitHub's own documentation covers each of these moves step by step, screens included: [creating an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue), [managing labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels) and [assigning issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users). Keep them for the day a button has moved; the habit is what this level is for.
+
 ## Level 1 on one card
 
 > **Title:** the outcome, plain, under 72 characters.

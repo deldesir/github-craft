@@ -22,6 +22,10 @@ The coach ticks two moves: an issue with at least one sub-issue, and an issue ma
 
 Open your parent issue and read only its progress bar and the list of children. Could a newcomer tell what is done, what is left and what is stuck? If the stuck part needs a sentence to explain, write that sentence on the blocked issue, so the explanation sits where people will look for it.
 
+## Going further
+
+GitHub's pages on [sub-issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues), [issue dependencies](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies) and [linked references](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls) show every place these links appear, and the limits on how deep a family of issues can go.
+
 ## Level 3 on one card
 
 > **Too big for one issue?** A parent with sub-issues.

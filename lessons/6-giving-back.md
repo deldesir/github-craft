@@ -24,6 +24,10 @@ The coach ticks two moves: an issue or a pull request you opened in someone else
 
 Read a pull request that a maintainer merged from a newcomer, in a project you admire. Notice how short it is, how clearly it says what it does, and how the conversation stays warm on both sides. That is the whole craft of this course in one page, and it is now yours to practise every week.
 
+## Going further
+
+Before your first contribution, GitHub's pages on [forking a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo), [syncing a fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork), [opening a pull request from a fork](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork) and [contributor guidelines](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors) are worth a slow read: they are what maintainers expect you to know.
+
 ## Level 6 on one card
 
 > **Read first:** CONTRIBUTING, issue forms, existing issues.

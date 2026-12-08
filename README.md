@@ -2,7 +2,7 @@
 
 Some projects feel calm the moment you open them. Every issue says what it wants and who has it, the board shows what is moving this week, each pull request tells its own story, and when something lands, the people who were waiting hear about it. None of that is talent. It is a handful of small moves, made every time, and this course teaches them one level at a time.
 
-You learn by doing. Each level is a short read with one scene in it, then a few moves you make yourself in your own copy of this repository. A small coach, running on GitHub Actions, watches what you do and ticks each move as it sees it. When a level is done, the coach says so, closes it and opens the next one. Your copy keeps the whole record, so in a few months you can look back and see when each skill became yours.
+You learn by doing. Each level is a short read with one scene in it, then a few moves you make yourself in your own copy of this repository. A small coach, running on GitHub Actions, watches what you do and ticks each move as it sees it. When a level is done, the coach says so, closes it and opens the next one. Your copy keeps the whole record, so in a few months you can look back and see when each skill became yours. Each lesson ends with links to GitHub's own documentation, for the day you want the details or a button has moved.
 
 ## Start
 
