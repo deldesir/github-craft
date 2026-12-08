@@ -1,0 +1,34 @@
+#separator:tab
+#html:false
+#columns:Front	Back
+What should an issue title name?	The outcome you want, in plain words, under 72 characters.
+Which line tells everyone when an issue is finished?	A line that starts with "Done when", followed by something anyone could check.
+Why put a name on an issue, even your own?	An issue with no one assigned belongs to nobody.
+Why no "feat:" or "fix:" at the start of a title?	The label already carries the kind of work; the title's first words are for the outcome.
+Who is an issue really written for?	A stranger, very often yourself a month from now.
+What does a label answer?	What kind of work this is: bug, enhancement, documentation, chore.
+What does a milestone answer?	Which goal the work serves, and by when.
+What does a project board answer?	Where each piece of work stands right now.
+How does a board keep itself up to date?	Its built-in workflows move closed issues and merged pull requests to Done.
+What is a saved view?	A filtered slice of the same items you look at often, like "This week" or "Bugs".
+One issue is really several tasks. What do you do?	Keep it as a parent and give it sub-issues; its progress bar fills as they close.
+One issue cannot move until another is finished. What do you mark?	"Blocked by" the issue it waits on, under Relationships in the sidebar.
+How do you link two issues loosely?	Mention the other one by its number, like #12, in a comment.
+Where do you start the branch for an issue?	From the issue itself: Development, then Create a branch.
+When do you open the pull request?	As a draft, right after the first push.
+What does a draft pull request tell others?	"I am on this, it is not finished, do not review it yet."
+What three things does a pull request description say?	What the change does, how it was checked, and what is still open.
+How does a pull request close its issue on merge?	A line like "Closes #12" in its description.
+When do you press "Ready for review"?	When the checks pass and the description is complete.
+Why a merge commit rather than a squash?	It keeps every commit, in order, with its author, which fills the contributors graph.
+What do you do right after a merge?	Delete the branch; the work lives on in main.
+Something you worked on just landed. What do you do the same day?	Comment on each item that waited on it: what resolved it (link), what is still open, how it reaches people.
+What do you check before writing "fixed"?	That what merged really does what you are about to promise.
+You close an issue by hand. What must go with it?	The right reason (completed, not planned, duplicate) and one line saying why.
+What is the rule for open pull requests?	None stays open without a next step: merge it, close it, or comment what it waits for.
+What do you do with a draft quiet for two weeks?	Push it forward, or close it with an honest note.
+What do you read before contributing to someone else's project?	Its CONTRIBUTING file, issue forms, code of conduct and existing issues.
+When should you ask in an issue before sending a pull request?	For anything larger than a small, clear fix.
+How do you change code in a project you cannot push to?	Fork it, branch, commit, and open a pull request from your fork.
+What keeps a fork easy to contribute from?	Syncing it with the original (Sync fork) before each new piece of work.
+How should a contribution to another project look?	Small, about one thing, saying what it does and how it was checked.
