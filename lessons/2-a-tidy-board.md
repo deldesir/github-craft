@@ -22,6 +22,10 @@ The coach ticks three moves: a milestone with a due date holding at least one is
 
 Look at your board and ask the corridor question out loud: what will be done by the date on your milestone? If you can answer in one sentence without opening an issue, the board is doing its job. If you cannot, the missing piece is usually a status nobody updated or a milestone nobody filled.
 
+## Going further
+
+When you want more than this lesson gives, GitHub explains [milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones), [projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects), the [built-in automations](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations) that move items for you, [saved views](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/managing-your-views), and how to [make a board public](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-visibility-of-your-projects).
+
 ## Level 2 on one card
 
 > **Label:** what kind of work. **Milestone:** which goal, and by when.

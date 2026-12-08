@@ -24,6 +24,10 @@ The coach ticks four moves on a merged pull request: it was opened as a draft an
 
 Open the issue your pull request closed and read its timeline from top to bottom. It should tell the whole story without you: opened, branch created, pull request linked, merged, closed. If someone joined your project tomorrow, that page would teach them how work moves here.
 
+## Going further
+
+Each step has its own page in GitHub's documentation: [creating a branch for an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue), [draft pull requests](https://docs.github.com/en/pull-requests/reference/pull-requests#draft-pull-requests), [linking a pull request to an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue), [marking it ready for review](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/changing-the-stage-of-a-pull-request), and [the three ways to merge](https://docs.github.com/en/pull-requests/reference/pull-request-merges), with what each one keeps.
+
 ## Level 4 on one card
 
 > **Branch** from the issue. **Draft** at the first push.

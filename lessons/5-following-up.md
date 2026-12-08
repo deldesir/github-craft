@@ -22,6 +22,10 @@ The coach ticks two moves: a comment on an issue that mentions a merged pull req
 
 Pick one closed issue in a project you trust and read its last three comments. Most of the time you will find exactly this pattern: a link to what fixed it, a word on when people will see it, and a thank-you to whoever reported it. It costs a minute and it is the reason people keep reporting problems instead of quietly leaving.
 
+## Going further
+
+GitHub documents [closing an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/closing-an-issue) with each of its reasons, and [configuring notifications](https://docs.github.com/en/subscriptions-and-notifications/get-started/configuring-notifications) so that what waits on you reaches you and the rest stays quiet.
+
 ## Level 5 on one card
 
 > **When it lands:** comment on each waiting item the same day.
